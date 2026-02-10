@@ -1,0 +1,7 @@
+package _DAM.Cine_V2.dto.request;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record DirectorRequestDTO(
+        @NotBlank(message = "El nombre no puede estar vacío") String nombre) {
+}
