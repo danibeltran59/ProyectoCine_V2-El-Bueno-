@@ -7,7 +7,6 @@ import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.MappingConstants;
 import org.mapstruct.Named;
-
 import java.util.Collections;
 import java.util.Set;
 import java.util.stream.Collectors;

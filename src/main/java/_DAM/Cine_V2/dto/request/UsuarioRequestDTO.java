@@ -5,7 +5,7 @@ import jakarta.validation.constraints.NotBlank;
 import java.util.Set;
 
 public record UsuarioRequestDTO(
-        @Email(message = "El formato del email no es válido") @NotBlank(message = "El email no puede estar vacío") String email,
-        @NotBlank(message = "La contraseña no puede estar vacía") String password,
-        Set<String> roles) {
+                @Email(message = "El formato del email no es válido") @NotBlank(message = "El email no puede estar vacío") String email,
+                @NotBlank(message = "La contraseña no puede estar vacía") String password,
+                Set<String> roles) {
 }
